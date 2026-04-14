@@ -1,0 +1,351 @@
+{
+  "filters": {
+    "category": ["T-shirts", "Shorts", "Shirts", "Hoodie", "Jeans"],
+    "priceRange": { "min": 50, "max": 500 },
+    "colors": [
+      "#00C12B",
+      "#F50606",
+      "#F5DD06",
+      "#F57906",
+      "#06CAF5",
+      "#063AF5",
+      "#7D06F5",
+      "#F506A4",
+      "#FFFFFF",
+      "#000000"
+    ],
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "dressStyle": ["Casual", "Formal", "Party", "Gym"]
+  },
+
+  "products": [
+    {
+      "id": 1,
+      "castegory": "T-shirts",
+      "name": "Gradient Graphic T-shirt",
+      "description": "A modern gradient graphic T-shirt made from soft cotton fabric. Designed for everyday casual wear with a comfortable regular fit.",
+      "price": 145,
+      "rating": 4.0,
+      "color": "#F5DD06",
+      "size": ["M", "L", "XL"],
+      "style": "Casual",
+      "img": "/assets/images/p1.png",
+      "images": [
+        "/assets/images/p1.png",
+        "/assets/images/p1b.png",
+        "/assets/images/p1c.png"
+      ],
+      "isNewArrival": true,
+      "isTopSelling": false,
+      "relatedIds": [2, 3, 6, 8]
+    },
+    {
+      "id": 2,
+      "category": "T-shirts",
+      "name": "Polo with Tipping Details",
+      "description": "A classic polo T-shirt featuring contrast tipping details. Perfect for a smart-casual look with breathable fabric and a polished finish.",
+      "price": 180,
+      "rating": 4.5,
+      "color": "#7D06F5",
+      "size": ["S", "M", "L"],
+      "style": "Casual",
+      "img": "/assets/images/p2.png",
+      "images": [
+        "/assets/images/p2.png",
+        "/assets/images/p2b.png",
+        "/assets/images/p2c.png"
+      ],
+      "isNewArrival": true,
+      "isTopSelling": false,
+      "relatedIds": [1, 3, 14, 19]
+    },
+    {
+      "id": 3,
+      "category": "T-shirts",
+      "name": "Black Striped T-shirt",
+      "description": "A timeless black striped T-shirt crafted from lightweight fabric. Offers a relaxed fit that keeps you comfortable all day long.",
+      "price": 120,
+      "original": 150,
+      "discount": 20,
+      "rating": 4.5,
+      "color": ["#000000", "#FFFFFF"],
+      "size": ["M", "L"],
+      "style": "Casual",
+      "img": "/assets/images/p3.png",
+      "images": [
+        "/assets/images/p3.png",
+        "/assets/images/p3b.png",
+        "/assets/images/p3c.png"
+      ],
+      "isNewArrival": true,
+      "isTopSelling": false,
+      "relatedIds": [1, 2, 6, 8]
+    },
+    {
+      "id": 4,
+      "category": "Jeans",
+      "name": "Skinny Fit Jeans",
+      "description": "Skinny fit jeans made from stretchable denim for a sharp silhouette. Designed to provide both style and comfort for daily wear.",
+      "price": 240,
+      "original": 260,
+      "discount": 10,
+      "rating": 4.5,
+      "color": "#063AF5",
+      "size": ["M", "L", "XL"],
+      "style": "Casual",
+      "img": "/assets/images/p4.png",
+      "images": [
+        "/assets/images/p4.png",
+        "/assets/images/p4b.png",
+        "/assets/images/p4c.png"
+      ],
+      "isNewArrival": true,
+      "isTopSelling": false,
+      "relatedIds": [12, 16, 20, 9]
+    },
+    {
+      "id": 5,
+      "category": "Shirts",
+      "name": "Checkered Shirt",
+      "description": "A stylish checkered shirt ideal for casual outings. Features a classic button-down design with a comfortable and breathable fabric.",
+      "price": 180,
+      "rating": 3.5,
+      "color": "#F50606",
+      "size": ["S", "M", "L"],
+      "style": "Casual",
+      "img": "/assets/images/p5.png",
+      "images": [
+        "/assets/images/p5.png",
+        "/assets/images/p5b.png",
+        "/assets/images/p5c.png"
+      ],
+      "isNewArrival": false,
+      "isTopSelling": true,
+      "relatedIds": [7, 13, 18, 3]
+    },
+    {
+      "id": 6,
+      "category": "T-shirts",
+      "name": "Sleeve Striped T-shirt",
+      "description": "A sporty sleeve-striped T-shirt made from lightweight fabric. Perfect for casual wear with a relaxed and breathable feel.",
+      "price": 130,
+      "original": 160,
+      "discount": 30,
+      "rating": 2.5,
+      "color": "#F57906",
+      "size": ["M", "L", "XL"],
+      "style": "Casual",
+      "img": "/assets/images/p6.png",
+      "images": [
+        "/assets/images/p6.png",
+        "/assets/images/p6b.png",
+        "/assets/images/p6c.png"
+      ],
+      "isNewArrival": false,
+      "isTopSelling": true,
+      "relatedIds": [1, 3, 8, 14]
+    },
+    {
+      "id": 7,
+      "category": "Shirts",
+      "name": "Vertical Striped Shirt",
+      "description": "A formal vertical striped shirt that delivers a sharp and professional look. Ideal for office and formal occasions.",
+      "price": 212,
+      "original": 232,
+      "discount": 20,
+      "rating": 4.5,
+      "color": "#00C12B",
+      "size": ["M", "L"],
+      "style": "Formal",
+      "img": "/assets/images/p7.png",
+      "images": [
+        "/assets/images/p7.png",
+        "/assets/images/p7b.png",
+        "/assets/images/p7c.png"
+      ],
+      "isNewArrival": false,
+      "isTopSelling": true,
+      "relatedIds": [5, 13, 18, 3]
+    },
+    {
+      "id": 8,
+      "category": "T-shirts",
+      "name": "Courage Graphic Tee",
+      "description": "A bold graphic T-shirt designed for street-style lovers. Made with soft cotton fabric for all-day comfort.",
+      "price": 145,
+      "rating": 3.5,
+      "color": "#F57906",
+      "size": ["S", "M", "L", "XL"],
+      "style": "Casual",
+      "img": "/assets/images/p8.png",
+      "images": [
+        "/assets/images/p8.png",
+        "/assets/images/p8b.png",
+        "/assets/images/p8c.png"
+      ],
+      "isNewArrival": false,
+      "isTopSelling": true,
+      "relatedIds": [1, 3, 6, 14]
+    },
+    {
+      "id": 9,
+      "category": "Shorts",
+      "name": "Loose Fit Bermuda Shorts",
+      "description": "Comfortable loose-fit bermuda shorts designed for summer wear. Lightweight fabric ensures relaxed everyday comfort.",
+      "price": 80,
+      "rating": 5.0,
+      "color": "#06CAF5",
+      "size": ["M", "L"],
+      "style": "Casual",
+      "img": "/assets/images/p9.png",
+      "images": [
+        "/assets/images/p9.png",
+        "/assets/images/p9b.png",
+        "/assets/images/p9c.png"
+      ],
+      "isNewArrival": false,
+      "isTopSelling": false,
+      "relatedIds": [20, 12, 16, 5]
+    },
+    {
+      "id": 10,
+      "category": "Hoodie",
+      "name": "Oversized Winter Hoodie",
+      "description": "A warm oversized hoodie designed for winter comfort. Features a soft inner lining and a trendy relaxed fit.",
+      "price": 320,
+      "rating": 5.0,
+      "color": "#000000",
+      "size": ["M", "L", "XL", "XXL"],
+      "style": "Casual",
+      "img": "/assets/images/p10.png",
+      "images": [
+        "/assets/images/p10.png",
+        "/assets/images/p10b.png",
+        "/assets/images/p10c.png"
+      ],
+      "isNewArrival": false,
+      "isTopSelling": false,
+      "relatedIds": [11, 17, 15, 3]
+    },
+    {
+      "id": 11,
+      "category": "Hoodie",
+      "name": "Zip-Up Sports Hoodie",
+      "description": "A zip-up sports hoodie built for workouts and active lifestyles. Breathable material with a functional athletic design.",
+      "price": 280,
+      "rating": 5.5,
+      "color": "#063AF5",
+      "size": ["S", "M", "L", "XL"],
+      "style": "Gym",
+      "img": "/assets/images/p11.png",
+      "images": [
+        "/assets/images/p11.png",
+        "/assets/images/p11b.png",
+        "/assets/images/p11c.png"
+      ],
+      "isNewArrival": false,
+      "isTopSelling": false,
+      "relatedIds": [17, 15, 10, 12]
+    },
+    {
+      "id": 12,
+      "category": "Jeans",
+      "name": "Faded Blue Jeans",
+      "description": "Classic faded blue jeans designed for everyday casual wear. Durable denim construction with a comfortable fit.",
+      "price": 260,
+      "rating": 4.5,
+      "color": "#06CAF5",
+      "size": ["M", "L", "XL"],
+      "style": "Casual",
+      "img": "/assets/images/p12.png",
+      "images": [
+        "/assets/images/p12.png",
+        "/assets/images/p12b.png",
+        "/assets/images/p12c.png"
+      ],
+      "isNewArrival": false,
+      "isTopSelling": false,
+      "relatedIds": [4, 16, 20, 9]
+    },
+    {
+      "id": 13,
+      "category": "Shirts",
+      "name": "Formal Office Shirt",
+      "description": "A clean and professional office shirt tailored for formal wear. Features a sharp collar and smooth premium fabric.",
+      "price": 210,
+      "rating": 3.5,
+      "color": "#FFFFFF",
+      "size": ["S", "M", "L", "XL"],
+      "style": "Formal",
+      "img": "/assets/images/p13.png",
+      "images": [
+        "/assets/images/p13.png",
+        "/assets/images/p13b.png",
+        "/assets/images/p13c.png"
+      ],
+      "isNewArrival": false,
+      "isTopSelling": false,
+      "relatedIds": [7, 18, 5, 3]
+    },
+    {
+      "id": 14,
+      "category": "T-shirts",
+      "name": "Party Wear Metallic Tee",
+      "description": "A standout metallic finish T-shirt perfect for party wear. Designed to deliver a bold and fashionable look.",
+      "price": 199,
+      "rating": 5.5,
+      "color": "#F506A4",
+      "size": ["S", "M", "L"],
+      "style": "Party",
+      "img": "/assets/images/p14.png",
+      "images": [
+        "/assets/images/p14.png",
+        "/assets/images/p14b.png",
+        "/assets/images/p14c.png"
+      ],
+      "isNewArrival": false,
+      "isTopSelling": false,
+      "relatedIds": [3, 6, 8, 19]
+    },
+    {
+      "id": 15,
+      "category": "Shorts",
+      "name": "Running Gym Shorts",
+      "description": "Lightweight gym shorts designed for running and training. Flexible fabric ensures ease of movement and comfort.",
+      "price": 95,
+      "rating": 4.5,
+      "color": "#000000",
+      "size": ["M", "L"],
+      "style": "Gym",
+      "img": "/assets/images/p15.png",
+      "images": [
+        "/assets/images/p15.png",
+        "/assets/images/p15b.png",
+        "/assets/images/p15c.png"
+      ],
+      "isNewArrival": false,
+      "isTopSelling": false,
+      "relatedIds": [11, 17, 10, 3]
+    },
+    {
+      "id": 16,
+      "category": "Jeans",
+      "name": "Ripped Street Jeans",
+      "description": "Trendy ripped jeans crafted for a bold streetwear look. Durable denim with distressed detailing for modern style.",
+      "price": 290,
+      "rating": 2.5,
+      "color": "#F57906",
+      "size": ["M", "L", "XL"],
+      "style": "Casual",
+      "img": "/assets/images/p16.png",
+      "images": [
+        "/assets/images/p16.png",
+        "/assets/images/p16b.png",
+        "/assets/images/p16c.png"
+      ],
+      "isNewArrival": false,
+      "isTopSelling": false,
+      "relatedIds": [4, 12, 20, 9]
+    }
+  ]
+}
